@@ -1,0 +1,1 @@
+This is the frontend built with Create React App. Run `npm install` then `npm start`.

@@ -1,0 +1,1 @@
+Backend: run `npm install` then set MONGO_URI in .env and `npm start`.
